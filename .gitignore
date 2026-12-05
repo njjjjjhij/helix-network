@@ -1,0 +1,3 @@
+# local test harness + screenshots are not part of the source
+shots/
+*.log
